@@ -1,3 +1,3 @@
 Welcome to the pseudoLucManifesto wiki!
 
-[Définitions en français]
+[Définitions(FR)](Définitions(FR))
